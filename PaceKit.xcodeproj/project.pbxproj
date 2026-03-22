@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0FFBA01BC97409E35AB8DC6F /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B8F56D5E0932C0C6EBF43F /* HistoryView.swift */; };
+		1AA08EFCBB8186F9462FD6E0 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4730BEDB922B9EA16F0CE86D /* WorkoutManager.swift */; };
+		260C7E2ABE7743A378320C6F /* WorkoutActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD659239805900512ED47F2 /* WorkoutActivityAttributes.swift */; };
+		2A60943826E0505D4A4F96D3 /* Workout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341968C0D9FB66BB865EA7E5 /* Workout.swift */; };
+		4C7407E6220993D3CC3105A3 /* WorkoutType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 851489F36E80837C9244D2D2 /* WorkoutType.swift */; };
+		4ECD27AEB3A1E01B6131DF4D /* Color+PaceKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7582A1198536C920BFFD1C /* Color+PaceKit.swift */; };
+		5758552D0343D8E0199FF487 /* HeartRateZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A655DB13DE7A59A65A23865 /* HeartRateZone.swift */; };
+		788A9369088B11C28BF8816A /* PaceKitWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3FFAD6452A09B3718E26DFB7 /* PaceKitWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		824282443D4E0F327E3ECF33 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F94DD2CFE7E7F0B632AF213A /* HealthKitManager.swift */; };
+		8FB2FB3F4043B4788D22E133 /* PaceKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E1D90A08A0FBF5E89FB033B /* PaceKitApp.swift */; };
+		8FDFBB0F5649A806D4EF6CDE /* WorkoutPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9AF79C775D2F29E1A17476 /* WorkoutPickerView.swift */; };
+		94985616E38920DBB191C70B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8152AC36E272472046200386 /* ContentView.swift */; };
+		B4A8F967138D9BB3D2D90ABC /* PaceKitWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A4BEA807C208D3D12933F7 /* PaceKitWidgets.swift */; };
+		C2F2FA72224F6B0F13CBC49C /* Date+PaceKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 784DDD2C7F73AC46AC819970 /* Date+PaceKit.swift */; };
+		CFC53B30C170464CFD482CD0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8FB9CCD7CE86A731D6FDF44 /* HomeView.swift */; };
+		D009B9777E61724E490F04B2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F1F82BB63AA8542C3EE9C74 /* Assets.xcassets */; };
+		D4126003832C0C7B740426F2 /* WorkoutDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D934DF40BE728AA44C11DEE1 /* WorkoutDetailView.swift */; };
+		E98E4C824DE3F01FA4C9E570 /* WorkoutActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD659239805900512ED47F2 /* WorkoutActivityAttributes.swift */; };
+		F8934FD31F4F7D925EC0714C /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5C676FB2D22003B856FC51 /* ActiveWorkoutView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4BA52180B172ADEBB23457DD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E7099895706036AC51361FEA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DD3EC28DCD03C779FD03EAD;
+			remoteInfo = PaceKitWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B5E9C0C3016D7DB431396EDD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				788A9369088B11C28BF8816A /* PaceKitWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1C560416D357BB0064CCFFAB /* PaceKitWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PaceKitWidgets.entitlements; sourceTree = "<group>"; };
+		1FD659239805900512ED47F2 /* WorkoutActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutActivityAttributes.swift; sourceTree = "<group>"; };
+		31FD03D7B9FDD663970C88A8 /* PaceKit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PaceKit.entitlements; sourceTree = "<group>"; };
+		341968C0D9FB66BB865EA7E5 /* Workout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workout.swift; sourceTree = "<group>"; };
+		3FFAD6452A09B3718E26DFB7 /* PaceKitWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PaceKitWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4341E795F9D25440F5795EDB /* PaceKit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PaceKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4730BEDB922B9EA16F0CE86D /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		4A9AF79C775D2F29E1A17476 /* WorkoutPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPickerView.swift; sourceTree = "<group>"; };
+		5E1D90A08A0FBF5E89FB033B /* PaceKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaceKitApp.swift; sourceTree = "<group>"; };
+		5F7582A1198536C920BFFD1C /* Color+PaceKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+PaceKit.swift"; sourceTree = "<group>"; };
+		707CBF20171AF255C5BA9F7B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		784DDD2C7F73AC46AC819970 /* Date+PaceKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+PaceKit.swift"; sourceTree = "<group>"; };
+		8152AC36E272472046200386 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		851489F36E80837C9244D2D2 /* WorkoutType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutType.swift; sourceTree = "<group>"; };
+		8A655DB13DE7A59A65A23865 /* HeartRateZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateZone.swift; sourceTree = "<group>"; };
+		8F1F82BB63AA8542C3EE9C74 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A8A4BEA807C208D3D12933F7 /* PaceKitWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaceKitWidgets.swift; sourceTree = "<group>"; };
+		A8FB9CCD7CE86A731D6FDF44 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AB5C676FB2D22003B856FC51 /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		B1B8F56D5E0932C0C6EBF43F /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		D934DF40BE728AA44C11DEE1 /* WorkoutDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailView.swift; sourceTree = "<group>"; };
+		F5C04065E786BF616C17421B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F94DD2CFE7E7F0B632AF213A /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2CD5ABB25A983124C1C57832 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AB5C676FB2D22003B856FC51 /* ActiveWorkoutView.swift */,
+				8152AC36E272472046200386 /* ContentView.swift */,
+				B1B8F56D5E0932C0C6EBF43F /* HistoryView.swift */,
+				A8FB9CCD7CE86A731D6FDF44 /* HomeView.swift */,
+				D934DF40BE728AA44C11DEE1 /* WorkoutDetailView.swift */,
+				4A9AF79C775D2F29E1A17476 /* WorkoutPickerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		469F3DE12D731FE1865C4285 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8F1F82BB63AA8542C3EE9C74 /* Assets.xcassets */,
+				F5C04065E786BF616C17421B /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5BCE94716A73D1F5685394A8 = {
+			isa = PBXGroup;
+			children = (
+				6A8880F6D4A86322ADE5A9E9 /* PaceKit */,
+				9EE4636E5CD36BA82FA3C186 /* PaceKitWidgets */,
+				7777910A456133D0482A6496 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A8880F6D4A86322ADE5A9E9 /* PaceKit */ = {
+			isa = PBXGroup;
+			children = (
+				31FD03D7B9FDD663970C88A8 /* PaceKit.entitlements */,
+				5E1D90A08A0FBF5E89FB033B /* PaceKitApp.swift */,
+				8873E7FBC842FFDC2A5CB8B3 /* Extensions */,
+				CD7AB8EA705EF7DE895EF258 /* Models */,
+				469F3DE12D731FE1865C4285 /* Resources */,
+				DBBD822D674C063B6BBD35A6 /* ViewModels */,
+				2CD5ABB25A983124C1C57832 /* Views */,
+			);
+			path = PaceKit;
+			sourceTree = "<group>";
+		};
+		7777910A456133D0482A6496 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4341E795F9D25440F5795EDB /* PaceKit.app */,
+				3FFAD6452A09B3718E26DFB7 /* PaceKitWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8873E7FBC842FFDC2A5CB8B3 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				5F7582A1198536C920BFFD1C /* Color+PaceKit.swift */,
+				784DDD2C7F73AC46AC819970 /* Date+PaceKit.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		9EE4636E5CD36BA82FA3C186 /* PaceKitWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				707CBF20171AF255C5BA9F7B /* Info.plist */,
+				1C560416D357BB0064CCFFAB /* PaceKitWidgets.entitlements */,
+				A8A4BEA807C208D3D12933F7 /* PaceKitWidgets.swift */,
+			);
+			path = PaceKitWidgets;
+			sourceTree = "<group>";
+		};
+		CD7AB8EA705EF7DE895EF258 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8A655DB13DE7A59A65A23865 /* HeartRateZone.swift */,
+				341968C0D9FB66BB865EA7E5 /* Workout.swift */,
+				1FD659239805900512ED47F2 /* WorkoutActivityAttributes.swift */,
+				851489F36E80837C9244D2D2 /* WorkoutType.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DBBD822D674C063B6BBD35A6 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F94DD2CFE7E7F0B632AF213A /* HealthKitManager.swift */,
+				4730BEDB922B9EA16F0CE86D /* WorkoutManager.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6DD3EC28DCD03C779FD03EAD /* PaceKitWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F75F4EF2F9FD632E1027829 /* Build configuration list for PBXNativeTarget "PaceKitWidgets" */;
+			buildPhases = (
+				C7CA5F21E0FBA3C8FA2908D2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaceKitWidgets;
+			packageProductDependencies = (
+			);
+			productName = PaceKitWidgets;
+			productReference = 3FFAD6452A09B3718E26DFB7 /* PaceKitWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		76373611F554183FC93D13C9 /* PaceKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2357D9AE448DE274591381A7 /* Build configuration list for PBXNativeTarget "PaceKit" */;
+			buildPhases = (
+				BED4CE7E9B7687D777A88C6F /* Sources */,
+				B2A01D62E2CAAE42EC17E4A5 /* Resources */,
+				B5E9C0C3016D7DB431396EDD /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88AA9DB699207E981A8D7FD8 /* PBXTargetDependency */,
+			);
+			name = PaceKit;
+			packageProductDependencies = (
+			);
+			productName = PaceKit;
+			productReference = 4341E795F9D25440F5795EDB /* PaceKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E7099895706036AC51361FEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6DD3EC28DCD03C779FD03EAD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					76373611F554183FC93D13C9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D57FB2B1799DC5E2FDDB5354 /* Build configuration list for PBXProject "PaceKit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5BCE94716A73D1F5685394A8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7777910A456133D0482A6496 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				76373611F554183FC93D13C9 /* PaceKit */,
+				6DD3EC28DCD03C779FD03EAD /* PaceKitWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B2A01D62E2CAAE42EC17E4A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D009B9777E61724E490F04B2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BED4CE7E9B7687D777A88C6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8934FD31F4F7D925EC0714C /* ActiveWorkoutView.swift in Sources */,
+				4ECD27AEB3A1E01B6131DF4D /* Color+PaceKit.swift in Sources */,
+				94985616E38920DBB191C70B /* ContentView.swift in Sources */,
+				C2F2FA72224F6B0F13CBC49C /* Date+PaceKit.swift in Sources */,
+				824282443D4E0F327E3ECF33 /* HealthKitManager.swift in Sources */,
+				5758552D0343D8E0199FF487 /* HeartRateZone.swift in Sources */,
+				0FFBA01BC97409E35AB8DC6F /* HistoryView.swift in Sources */,
+				CFC53B30C170464CFD482CD0 /* HomeView.swift in Sources */,
+				8FB2FB3F4043B4788D22E133 /* PaceKitApp.swift in Sources */,
+				2A60943826E0505D4A4F96D3 /* Workout.swift in Sources */,
+				E98E4C824DE3F01FA4C9E570 /* WorkoutActivityAttributes.swift in Sources */,
+				D4126003832C0C7B740426F2 /* WorkoutDetailView.swift in Sources */,
+				1AA08EFCBB8186F9462FD6E0 /* WorkoutManager.swift in Sources */,
+				8FDFBB0F5649A806D4EF6CDE /* WorkoutPickerView.swift in Sources */,
+				4C7407E6220993D3CC3105A3 /* WorkoutType.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7CA5F21E0FBA3C8FA2908D2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4A8F967138D9BB3D2D90ABC /* PaceKitWidgets.swift in Sources */,
+				260C7E2ABE7743A378320C6F /* WorkoutActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		88AA9DB699207E981A8D7FD8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DD3EC28DCD03C779FD03EAD /* PaceKitWidgets */;
+			targetProxy = 4BA52180B172ADEBB23457DD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		130849705FD9ABFFD5DEEE4D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PaceKit/PaceKit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = PaceKit/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ianhandy.PaceKit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2BA9F715A9E54DDB9318DEBD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		47BFEBB68C9EECE069F44122 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PaceKitWidgets/PaceKitWidgets.entitlements;
+				INFOPLIST_FILE = PaceKitWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ianhandy.PaceKit.PaceKitWidgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		928513338AC75A4188248950 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PaceKit/PaceKit.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = PaceKit/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ianhandy.PaceKit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C52FF095D3587214F23B6641 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		FE7B023C9E6B7B8B0D103EC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PaceKitWidgets/PaceKitWidgets.entitlements;
+				INFOPLIST_FILE = PaceKitWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ianhandy.PaceKit.PaceKitWidgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2357D9AE448DE274591381A7 /* Build configuration list for PBXNativeTarget "PaceKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				130849705FD9ABFFD5DEEE4D /* Debug */,
+				928513338AC75A4188248950 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5F75F4EF2F9FD632E1027829 /* Build configuration list for PBXNativeTarget "PaceKitWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47BFEBB68C9EECE069F44122 /* Debug */,
+				FE7B023C9E6B7B8B0D103EC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D57FB2B1799DC5E2FDDB5354 /* Build configuration list for PBXProject "PaceKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BA9F715A9E54DDB9318DEBD /* Debug */,
+				C52FF095D3587214F23B6641 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E7099895706036AC51361FEA /* Project object */;
+}

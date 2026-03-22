@@ -1,0 +1,61 @@
+name: PaceKit
+options:
+  bundleIdPrefix: com.ianhandy
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  minimumXcodeGenVersion: "2.40"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  PaceKit:
+    type: application
+    platform: iOS
+    sources:
+      - path: PaceKit
+    info:
+      path: PaceKit/Resources/Info.plist
+      properties:
+        NSHealthShareUsageDescription: "PaceKit reads your health data to display workout metrics and progress."
+        NSHealthUpdateUsageDescription: "PaceKit saves your workouts and heart rate data to Apple Health."
+        NSBluetoothAlwaysUsageDescription: "PaceKit connects to Bluetooth heart rate monitors to track your heart rate during workouts."
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        CFBundleDisplayName: PaceKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ianhandy.PaceKit
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: 1
+    entitlements:
+      path: PaceKit/PaceKit.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    dependencies:
+      - target: PaceKitWidgets
+        embed: true
+
+  PaceKitWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: PaceKitWidgets
+      - path: PaceKit/Models/WorkoutActivityAttributes.swift
+    info:
+      path: PaceKitWidgets/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ianhandy.PaceKit.PaceKitWidgets
+        TARGETED_DEVICE_FAMILY: 1
+    entitlements:
+      path: PaceKitWidgets/PaceKitWidgets.entitlements
+      properties: {}
